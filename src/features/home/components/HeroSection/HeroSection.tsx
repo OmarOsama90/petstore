@@ -80,8 +80,13 @@ export function HeroSection({ className, imageSrc }: HeroSectionProps) {
         <div data-hero-visual="" className="relative mx-auto w-full max-w-lg">
           <div data-hero-frame="" className="relative rounded-[2.5rem] border border-sage/40 bg-sage/20 p-3 shadow-[0_35px_70px_-45px_rgba(36,75,60,0.45)]">
             <ImageSlot
-              alt="رسم توضيحي لقط وكلب معاً ضمن مستلزمات الحيوانات الأليفة"
+              alt={
+                imageSrc
+                  ? "كلب وقطة يلعبان معاً"
+                  : "رسم توضيحي لقط وكلب معاً ضمن مستلزمات الحيوانات الأليفة"
+              }
               src={imageSrc}
+              imageClassName="object-[50%_70%]"
               fallback={<HeroArtwork />}
               className="aspect-[4/5] w-full rounded-[2rem] bg-cream sm:aspect-square lg:aspect-[5/6]"
               sizes="(max-width: 1024px) 100vw, 45vw"
