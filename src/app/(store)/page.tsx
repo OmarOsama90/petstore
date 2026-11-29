@@ -11,7 +11,7 @@ import {
 export default function HomePage() {
   return (
     <HomeAnimations>
-      <HeroSection />
+      <HeroSection imageSrc="/images/hero.jpg" />
       <CategorySection />
       <BestSellersSection />
       <PromotionalBanner />
