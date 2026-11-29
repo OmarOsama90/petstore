@@ -1,0 +1,65 @@
+import { featuredProducts, type MockProduct } from "@/features/home/data";
+
+const extraShopProducts: MockProduct[] = [
+  {
+    id: "demo-7",
+    name: "طعام القطط الرطب — سلمون",
+    slug: "wet-cat-food-salmon",
+    price: 38,
+    currency: "SAR",
+    badge: "جديد",
+    categoryId: "cat-food",
+    artwork: "cat-food",
+  },
+  {
+    id: "demo-8",
+    name: "طعام الكلاب الجاف — دجاج وأرز",
+    slug: "dry-dog-food-chicken-rice",
+    price: 135,
+    compareAtPrice: 160,
+    currency: "SAR",
+    categoryId: "dog-food",
+    artwork: "dog-food",
+  },
+  {
+    id: "demo-9",
+    name: "حبل شد ولعب للكلاب",
+    slug: "dog-rope-tug-toy",
+    price: 29,
+    currency: "SAR",
+    categoryId: "toys",
+    artwork: "toy",
+  },
+  {
+    id: "demo-10",
+    name: "مجموعة ألعاب ريش للقطط",
+    slug: "cat-feather-toy-set",
+    price: 42,
+    compareAtPrice: 55,
+    currency: "SAR",
+    badge: "مختار",
+    categoryId: "toys",
+    artwork: "toy",
+  },
+  {
+    id: "demo-11",
+    name: "فرشاة تمشيط لطيفة للقطط والكلاب",
+    slug: "gentle-pet-grooming-brush",
+    price: 48,
+    currency: "SAR",
+    categoryId: "grooming",
+    artwork: "shampoo",
+  },
+  {
+    id: "demo-12",
+    name: "وعاء طعام ستانلس ستيل مزدوج",
+    slug: "double-stainless-pet-bowl",
+    price: 75,
+    currency: "SAR",
+    badge: "جديد",
+    categoryId: "accessories",
+    artwork: "collar",
+  },
+];
+
+export const shopProducts: MockProduct[] = [...featuredProducts, ...extraShopProducts];

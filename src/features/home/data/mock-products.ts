@@ -1,3 +1,5 @@
+import type { CategoryArtworkKind } from "./categories";
+
 export type ProductArtworkKind =
   | "cat-food"
   | "dog-food"
@@ -14,6 +16,7 @@ export interface MockProduct {
   compareAtPrice?: number;
   currency: "SAR";
   badge?: string;
+  categoryId: CategoryArtworkKind;
   artwork: ProductArtworkKind;
   imageSrc?: string;
 }
@@ -27,6 +30,7 @@ export const featuredProducts: MockProduct[] = [
     compareAtPrice: 110,
     currency: "SAR",
     badge: "مختار",
+    categoryId: "cat-food",
     artwork: "cat-food",
   },
   {
@@ -35,6 +39,7 @@ export const featuredProducts: MockProduct[] = [
     slug: "wet-dog-food-beef",
     price: 45,
     currency: "SAR",
+    categoryId: "dog-food",
     artwork: "dog-food",
   },
   {
@@ -45,6 +50,7 @@ export const featuredProducts: MockProduct[] = [
     compareAtPrice: 50,
     currency: "SAR",
     badge: "جديد",
+    categoryId: "toys",
     artwork: "toy",
   },
   {
@@ -53,6 +59,7 @@ export const featuredProducts: MockProduct[] = [
     slug: "comfortable-pet-collar",
     price: 120,
     currency: "SAR",
+    categoryId: "accessories",
     artwork: "collar",
   },
   {
@@ -62,6 +69,7 @@ export const featuredProducts: MockProduct[] = [
     price: 55,
     compareAtPrice: 70,
     currency: "SAR",
+    categoryId: "grooming",
     artwork: "shampoo",
   },
   {
@@ -71,6 +79,7 @@ export const featuredProducts: MockProduct[] = [
     price: 199,
     currency: "SAR",
     badge: "مختار",
+    categoryId: "accessories",
     artwork: "bed",
   },
 ];

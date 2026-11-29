@@ -1,13 +1,12 @@
-import { ShopHeader, ProductFilters, ProductSort, ProductGrid, ShopPagination } from "@/features/shop";
+import type { Metadata } from "next";
+import { ShopCatalog } from "@/features/shop";
+
+export const metadata: Metadata = {
+  title: "المتجر",
+  description:
+    "تصفح جميع مستلزمات القطط والكلاب من طعام، ألعاب، إكسسوارات، ومنتجات عناية يومية في متجر نيو.",
+};
 
 export default function ShopPage() {
-  return (
-    <main>
-      <ShopHeader />
-      <ProductFilters />
-      <ProductSort />
-      <ProductGrid />
-      <ShopPagination />
-    </main>
-  );
+  return <ShopCatalog />;
 }

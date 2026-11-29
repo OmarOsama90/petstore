@@ -3,7 +3,7 @@ import { routes } from "@/config";
 export type CategoryArtworkKind = "cat-food" | "dog-food" | "toys" | "accessories" | "grooming";
 
 export interface MockCategory {
-  id: string;
+  id: CategoryArtworkKind;
   name: string;
   description: string;
   href: string;
