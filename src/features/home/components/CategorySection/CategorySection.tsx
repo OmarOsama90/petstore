@@ -49,7 +49,7 @@ export function CategorySection({ className }: CategorySectionProps) {
 
         <ul
           data-category-grid=""
-          className="mt-10 grid grid-cols-2 gap-3 sm:mt-12 sm:grid-cols-3 sm:gap-5 lg:grid-cols-5"
+          className="mt-10 grid grid-cols-2 gap-3 sm:mt-12 sm:grid-cols-3 sm:gap-5 lg:grid-cols-6"
         >
           {categories.map((category, index) => (
             <li
