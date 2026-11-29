@@ -1,6 +1,6 @@
 import { routes } from "@/config";
 
-export type CategoryArtworkKind = "cat-food" | "dog-food" | "toys" | "accessories" | "grooming";
+export type CategoryArtworkKind = "cat-food" | "dog-food" | "toys" | "accessories" | "grooming" | "birds";
 
 export interface MockCategory {
   id: CategoryArtworkKind;
@@ -46,5 +46,12 @@ export const categories: MockCategory[] = [
     description: "مستلزمات العناية اليومية",
     href: routes.store.shop,
     artwork: "grooming",
+  },
+  {
+    id: "birds",
+    name: "طعام الطيور",
+    description: "أغذية عضوية للببغاوات والطيور",
+    href: routes.store.shop,
+    artwork: "birds",
   },
 ];
