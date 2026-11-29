@@ -145,7 +145,7 @@ export function ShopCatalog() {
               />
 
               <p className="mt-4 text-xs text-charcoal/45 sm:text-sm">
-                عرض توضيحي ببيانات تجريبية؛ الأسعار والتفاصيل ليست مخزوناً حقيقياً.
+                يمكنك إضافة المنتجات إلى سلتك مباشرة؛ الأسعار والتفاصيل توضيحية.
               </p>
 
               <div className="mt-6">

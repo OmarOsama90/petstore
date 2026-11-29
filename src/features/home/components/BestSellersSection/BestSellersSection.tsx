@@ -6,9 +6,9 @@ import {
   SectionHeading,
 } from "@/components/shared";
 import { routes } from "@/config";
+import { AddToCartButton } from "@/features/cart/components/AddToCartButton";
 import { cn } from "@/lib/utils";
 import { featuredProducts } from "../../data";
-import { DemoAddToCartButton } from "./DemoAddToCartButton";
 import { ProductArtwork } from "./ProductArtwork";
 
 export interface BestSellersSectionProps {
@@ -40,7 +40,7 @@ export function BestSellersSection({ className }: BestSellersSectionProps) {
         />
 
         <p className="mt-4 text-xs text-charcoal/45 sm:text-sm">
-         عرض توضيحي ببيانات تجريبية؛ الأسعار والتفاصيل ليست مخزوناً حقيقياً.
+          يمكنك إضافة المنتجات إلى سلتك مباشرة؛ الأسعار والتفاصيل توضيحية.
         </p>
 
         <div
@@ -53,7 +53,7 @@ export function BestSellersSection({ className }: BestSellersSectionProps) {
                 product={product}
                 imageFallback={<ProductArtwork kind={product.artwork} />}
                 imageSizes="(max-width: 640px) 45vw, (max-width: 1024px) 30vw, 25vw"
-                action={<DemoAddToCartButton productName={product.name} />}
+                action={<AddToCartButton product={product} />}
               />
             </div>
           ))}

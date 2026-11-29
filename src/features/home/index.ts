@@ -5,8 +5,6 @@ export {
   type BestSellersSectionProps,
   ProductArtwork,
   type ProductArtworkProps,
-  DemoAddToCartButton,
-  type DemoAddToCartButtonProps,
 } from "./components/BestSellersSection";
 export { PromotionalBanner, type PromotionalBannerProps } from "./components/PromotionalBanner";
 export { WhyChooseUs, type WhyChooseUsProps } from "./components/WhyChooseUs";

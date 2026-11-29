@@ -2,7 +2,8 @@
 
 import { motion, useReducedMotion } from "framer-motion";
 import { ProductCard } from "@/components/shared";
-import { DemoAddToCartButton, ProductArtwork } from "@/features/home";
+import { AddToCartButton } from "@/features/cart/components/AddToCartButton";
+import { ProductArtwork } from "@/features/home";
 import type { MockProduct } from "@/features/home/data";
 import { cn } from "@/lib/utils";
 
@@ -38,7 +39,7 @@ export function ProductGrid({ products, className }: ProductGridProps) {
             product={product}
             imageFallback={<ProductArtwork kind={product.artwork} />}
             imageSizes="(max-width: 640px) 45vw, (max-width: 1024px) 30vw, 25vw"
-            action={<DemoAddToCartButton productName={product.name} />}
+            action={<AddToCartButton product={product} />}
           />
         </motion.div>
       ))}
