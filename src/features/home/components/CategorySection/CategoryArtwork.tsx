@@ -64,6 +64,16 @@ export function CategoryArtwork({ kind }: CategoryArtworkProps) {
           <path d="M38 78v12m12-12v12m20-12v12m12-12v12" stroke="#244B3C" strokeWidth="2" />
         </>
       ) : null}
+
+      {kind === "birds" ? (
+        <>
+          <path d="M30 70c0-20 14-34 32-34 12 0 20 6 24 14l10 4-10 4c-2 18-16 30-32 30-14 0-24-8-24-18Z" fill="#FAF7F0" />
+          <path d="M44 72c8 6 20 6 28-2" stroke="#A8BDA6" strokeWidth="5" />
+          <path d="M86 54l12 4-12 4" fill="#E99A58" />
+          <circle cx="76" cy="52" r="2.5" fill="#244B3C" stroke="none" />
+          <path d="M48 100v10m14-10v10M40 110h28" stroke="#244B3C" />
+        </>
+      ) : null}
     </svg>
   );
 }
