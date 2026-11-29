@@ -14,6 +14,7 @@ import {
   UserIcon,
 } from "@/components/shared";
 import { routes, storeNavigation } from "@/config";
+import { useOptionalCart } from "@/features/cart";
 import { cn } from "@/lib/utils";
 
 export interface HeaderProps {
@@ -21,9 +22,11 @@ export interface HeaderProps {
   className?: string;
 }
 
-export function Header({ cartCount = 0, className }: HeaderProps) {
+export function Header({ cartCount, className }: HeaderProps) {
   const pathname = usePathname();
   const menuId = useId();
+  const cart = useOptionalCart();
+  const resolvedCartCount = cartCount ?? cart?.itemCount ?? 0;
   const [menuState, setMenuState] = useState({ pathname, open: false });
   const isMobileMenuOpen = menuState.pathname === pathname && menuState.open;
 
@@ -83,7 +86,7 @@ export function Header({ cartCount = 0, className }: HeaderProps) {
             <UserIcon className="h-5 w-5" />
           </Link>
 
-          <CartIcon itemCount={cartCount} />
+          <CartIcon itemCount={resolvedCartCount} />
 
           <button
             type="button"

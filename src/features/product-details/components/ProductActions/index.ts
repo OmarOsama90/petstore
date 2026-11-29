@@ -1,1 +1,5 @@
-export { ProductActions, type ProductActionsProps } from "./ProductActions";
+export {
+  ProductActions,
+  type ProductActionsProps,
+  type ProductActionsStatus,
+} from "./ProductActions";

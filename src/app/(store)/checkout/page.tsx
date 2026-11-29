@@ -1,12 +1,11 @@
-import { ShippingAddressForm, DeliveryMethodSelector, PaymentMethodSelector, OrderSummary } from "@/features/checkout";
+import type { Metadata } from "next";
+import { CheckoutExperience } from "@/features/checkout";
+
+export const metadata: Metadata = {
+  title: "إتمام الطلب",
+  description: "راجع طلبك وأدخل بيانات التواصل والشحن في متجر نيو.",
+};
 
 export default function CheckoutPage() {
-  return (
-    <main>
-      <ShippingAddressForm />
-      <DeliveryMethodSelector />
-      <PaymentMethodSelector />
-      <OrderSummary />
-    </main>
-  );
+  return <CheckoutExperience />;
 }

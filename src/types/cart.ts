@@ -7,6 +7,10 @@ export interface CartItem {
   price: number;
   quantity: number;
   imageUrl?: string;
+  variantId?: string;
+  variantLabel?: string;
+  sku?: string;
+  currency?: "SAR";
 }
 
 export interface Cart {

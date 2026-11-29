@@ -8,6 +8,23 @@ export type ProductArtworkKind =
   | "shampoo"
   | "bed";
 
+export interface ProductVariant {
+  id: string;
+  label: string;
+  price?: number;
+  compareAtPrice?: number;
+  imageSrc?: string;
+  artwork?: ProductArtworkKind;
+  sku?: string;
+  stock?: number;
+  inStock?: boolean;
+}
+
+export interface ProductSpecification {
+  label: string;
+  value: string;
+}
+
 export interface MockProduct {
   id: string;
   name: string;
@@ -19,6 +36,20 @@ export interface MockProduct {
   categoryId: CategoryArtworkKind;
   artwork: ProductArtworkKind;
   imageSrc?: string;
+  images?: readonly string[];
+  brand?: string;
+  sku?: string;
+  shortDescription?: string;
+  description?: string;
+  features?: readonly string[];
+  ingredients?: string;
+  specifications?: readonly ProductSpecification[];
+  usageInstructions?: string;
+  petType?: string;
+  ageSuitability?: string;
+  stock?: number;
+  inStock?: boolean;
+  variants?: readonly ProductVariant[];
 }
 
 export const featuredProducts: MockProduct[] = [

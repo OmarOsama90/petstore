@@ -10,6 +10,7 @@ export { Header, type HeaderProps } from "./Header";
 export {
   ArrowLeftIcon,
   BagIcon,
+  CheckIcon,
   ChatIcon,
   CloseIcon,
   HeartIcon,

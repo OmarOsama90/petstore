@@ -1,6 +1,7 @@
 export {
   ArrowLeftIcon,
   BagIcon,
+  CheckIcon,
   ChatIcon,
   CloseIcon,
   HeartIcon,
