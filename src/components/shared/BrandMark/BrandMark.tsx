@@ -1,7 +1,10 @@
+import Image from "next/image";
 import Link from "next/link";
 import { routes, siteConfig } from "@/config";
 import { cn } from "@/lib/utils";
-import { PawIcon } from "@/components/shared/Icons";
+
+// ضع ملف الشعار هنا: public/images/logo.png (الشعار نفسه يحتوي على الاسم)
+const LOGO_SRC = "/images/logo.png";
 
 export interface BrandMarkProps {
   className?: string;
@@ -15,37 +18,25 @@ export function BrandMark({
   asLink = false,
 }: BrandMarkProps) {
   const content = (
-    <>
-      <span
-        className={cn(
-          "grid h-10 w-10 shrink-0 place-items-center rounded-xl transition-transform duration-300 group-hover:rotate-[-8deg]",
-          inverted ? "bg-cream text-forest" : "bg-forest text-cream",
-        )}
-      >
-        <PawIcon className="h-5 w-5" />
-      </span>
-      <span className="flex flex-col leading-none">
-        <span
-          className={cn(
-            "text-xl font-bold tracking-tight",
-            inverted ? "text-cream" : "text-forest",
-          )}
-        >
-          {siteConfig.name}
-        </span>
-        <span
-          className={cn(
-            "mt-1 text-[10px] font-medium tracking-wide",
-            inverted ? "text-sage" : "text-charcoal/55",
-          )}
-        >
-          {siteConfig.nameAr}
-        </span>
-      </span>
-    </>
+    <span
+      className={cn(
+        "inline-flex items-center transition-transform duration-300 group-hover:scale-105",
+        inverted && "rounded-xl bg-cream p-1.5",
+      )}
+    >
+      <Image
+        src={LOGO_SRC}
+        alt={siteConfig.nameAr}
+        width={0}
+        height={0}
+        sizes="160px"
+        priority
+        className="h-12 w-auto"
+      />
+    </span>
   );
 
-  const classes = cn("group inline-flex items-center gap-2.5", className);
+  const classes = cn("group inline-flex items-center", className);
 
   if (asLink) {
     return (
