@@ -1,7 +1,7 @@
-import Image from "next/image";
 import Link from "next/link";
 import { routes, siteConfig } from "@/config";
 import { cn } from "@/lib/utils";
+import { PawIcon } from "@/components/shared/Icons";
 
 export interface BrandMarkProps {
   className?: string;
@@ -18,18 +18,11 @@ export function BrandMark({
     <>
       <span
         className={cn(
-          "relative grid h-10 w-10 shrink-0 place-items-center overflow-hidden rounded-xl transition-transform duration-300 group-hover:rotate-[-8deg]",
-          inverted ? "bg-cream" : "bg-forest",
+          "grid h-10 w-10 shrink-0 place-items-center rounded-xl transition-transform duration-300 group-hover:rotate-[-8deg]",
+          inverted ? "bg-cream text-forest" : "bg-forest text-cream",
         )}
       >
-        <Image
-          src="/images/new-store-icon.png"
-          alt="New store"
-          width={40}
-          height={40}
-          priority
-          className="h-full w-full object-contain"
-        />
+        <PawIcon className="h-5 w-5" />
       </span>
       <span className="flex flex-col leading-none">
         <span
